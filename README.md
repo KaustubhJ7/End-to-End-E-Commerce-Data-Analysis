@@ -91,7 +91,7 @@ This project involved real, unscripted debugging rather than a clean first-try b
 ---
 
 ## Repository Structure
-
+'''
 End-to-End E-Commerce Data Analysis/
 ├── data/
 │ └── raw/ # original 9 Olist CSV files
@@ -103,7 +103,7 @@ End-to-End E-Commerce Data Analysis/
 ├── powerbi/
 │ └── olist_dashboard.pbix
 └── README.md
-
+'''
 
 
 ---
